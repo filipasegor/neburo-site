@@ -1,0 +1,12 @@
+# Database dump is several gigabytes and is not part of the site files.
+*.sql
+
+# Database password and local connection settings.
+**/core/config/config.inc.php
+
+# Generated cache and publish tokens.
+**/core/cache/
+**/.beacon/
+
+.DS_Store
+*.log
